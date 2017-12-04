@@ -16,7 +16,7 @@ Pour le code, le fichier app.js est celui qui lance l’application. Il fait app
 
 * ## Les tests :
 ### Comment les exécuter ?
-Il suffit d'écrire dans la barre d’adresse de son navigateur, {adresse de son serveur local}/todo-list-app/test/SpecRunner.html suivi d'"entrer". Par exemple, http://localhost/todo-list-app//test/SpecRunner.html suivi d'"entrer".
+Il suffit d'écrire dans la barre d’adresse de son navigateur, {adresse de son serveur local}/todo-list-app/test/SpecRunner.html suivi d'"entrer". Par exemple, http://localhost/todo-list-app/test/SpecRunner.html suivi d'"entrer".
 ### Comment en rajouter ?
 Suivre la documentation sur  https://jasmine.github.io/pages/docs_home.html. 
 Les tests se trouvent dans le fichier todo-list-app/test/ControllerSpec.js
