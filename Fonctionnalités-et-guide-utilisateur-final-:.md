@@ -1,4 +1,4 @@
-## # Introduction:
+## # Introduction :
 Le projet permet de lister des tâches à effectuer, de les sauvegarder en local, de les modifier, de changer leur état et de les supprimer.
 
 ## # Plus précisément :
