@@ -24,10 +24,10 @@ Le fichier view.js s’occupe de l’affichage en lien avec le fichier template.
 ### Comment les exécuter ?
 Il suffit d'écrire dans la barre d’adresse de son navigateur, {adresse de son serveur local}/todo-list-app/test/SpecRunner.html suivi d'"entrer". Par exemple, http://localhost/todo-list-app/test/SpecRunner.html suivi d'"entrer".
 ### Comment en rajouter ?
-Suivre la documentation sur  https://jasmine.github.io/pages/docs_home.html. 
+Suivre la documentation Jasmine sur  https://jasmine.github.io/pages/docs_home.html. 
 
 
-Les tests se trouvent dans le fichier todo-list-app/test/ControllerSpec.js
+Il est possible de compléter ces tests qui se trouvent dans le fichier todo-list-app/test/ControllerSpec.js
 
 * ## Préconisations :
 Le code Javascript de ce projet respecte la camelCase.
