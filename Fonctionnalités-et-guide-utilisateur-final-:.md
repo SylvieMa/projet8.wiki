@@ -1,5 +1,5 @@
 ## Introduction :
-Le projet permet de lister des tâches à effectuer, de les sauvegarder dans le stockage local du navigateur, de les modifier, de changer leur état et de les supprimer.
+Le projet permet de lister des tâches à effectuer, de les sauvegarder dans le stockage local du navigateur, de les modifier, de changer leur état ou de les supprimer.
 
 ## Guide utilisateur :
 * Pour **ajouter un nouvel item**, cliquer sur le champ « What needs to be done ? » et y écrire le titre de l’item puis taper « entrer ».
