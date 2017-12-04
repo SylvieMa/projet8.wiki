@@ -1,7 +1,7 @@
-## # Introduction :
+## Introduction :
 Le projet permet de lister des tâches à effectuer, de les sauvegarder en local, de les modifier, de changer leur état et de les supprimer.
 
-## # Plus précisément :
+## Plus précisément :
 * Pour **ajouter un nouvel item**, cliquer sur le champ « What needs to be done ? » et y écrire le titre de l’item puis taper « entrer ».
 * Pour **modifier le titre d’un item**, double-cliquer sur le titre d’un item, modifier le texte puis taper sur « entrer ».
 * Pour **changer l’état d’un item** (actif/complété), dans la ligne de cet item, cliquer sur le bouton radio.
