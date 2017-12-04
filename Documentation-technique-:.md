@@ -9,7 +9,7 @@ Télécharger le dossier complet du repository et le mettre à la racine de son 
 Il suffit d'écrire dans la barre d’adresse de son navigateur, {adresse de son serveur local}/todo-list-app/index.html suivi d'"entrer". Par exemple, http://localhost/todo-list-app/index.html suivi d'"entrer".
 
 * ## Technologies employées :
-Le code utilise node.js. 
+Le code Javascript utilise node.js. 
 
 Les tests sont écrits en Jasmine.
 
