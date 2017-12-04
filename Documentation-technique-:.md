@@ -15,7 +15,7 @@ Pour le code, le fichier app.js est celui qui lance l’application. Il fait app
 
 * ## Les tests :
 ### Comment les exécuter ?
-Sur son ordinateur, aller dans le dossier todo-list-app/test et lancer SpecRunner.html
+Sur son ordinateur, aller dans le dossier todo-list-app/test et double-clicker sur SpecRunner.html
 ### Comment en rajouter ?
 Ils se trouvent dans le fichier todo-list-app/test/ControllerSpec.js
 
