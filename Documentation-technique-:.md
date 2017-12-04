@@ -3,7 +3,7 @@
 L’utilisation d’un serveur local (comme Wamp par exemple) est nécessaire.
 ### Pour installer le projet, 
 télécharger le dossier complet et le mettre à la racine de son serveur local. Ensuite, dans sa console de commande, se placer dans le dossier todo-list-app/node-modules puis taper la commande npm install.
-Comment utiliser le projet ?
+### Comment utiliser le projet ?
 Il suffit de taper dans son navigateur, dans la barre d’adresse, localhost/todo-list-app/index.html
 
 * ## Technologies employées :
