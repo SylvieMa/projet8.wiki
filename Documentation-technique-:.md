@@ -1,6 +1,6 @@
 * ## Comment installer le projet ?
 ### Prérequis : 
-Il faut installer node.js et npm (Voir le site https://nodejs.org/en/). 
+Il faut avoir installé au préalable node.js et npm (Voir le site https://nodejs.org/en/). 
 
 L’utilisation d’un serveur local (comme Wamp par exemple) est nécessaire.
 ### Pour installer le projet : 
