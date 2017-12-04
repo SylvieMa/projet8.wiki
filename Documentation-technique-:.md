@@ -23,5 +23,5 @@ Les tests se trouvent dans le fichier todo-list-app/test/ControllerSpec.js
 
 * ## Préconisations :
 Le code Javascript de ce projet respecte la camelCase.
-Chaque méthode y est précédée de commentaires expliquant le but de la méthode ainsi que les paramètres appelés et les valeurs de retours.
+Chaque méthode y est précédée de commentaires expliquant le but de la méthode ainsi que les paramètres appelés et les valeurs éventuelles de retours.
 
